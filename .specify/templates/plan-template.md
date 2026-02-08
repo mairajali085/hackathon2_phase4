@@ -31,11 +31,7 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-**Spec-Driven Development**: Verify that all actions stem from specs in /specs/ and agents reference specs explicitly (e.g., "@specs/features/task-crud.md") before acting.
-**Technology Stack Adherence**: Verify strict adherence to specified technology stack: Frontend: Next.js 16+ (App Router), TypeScript, Tailwind CSS; Backend: Python FastAPI, SQLModel ORM; Database: Neon Serverless PostgreSQL.
-**Function Integrity**: Verify that all functions (e.g., CRUD operations, auth flows) are testable and error-free with unit tests included.
-**Security-First Architecture**: Verify all API endpoints implement proper authentication and authorization with JWT tokens required in Authorization header.
-**Agent Connectivity**: Verify that agents form a swarm-like network with proper communication between components.
+[Gates determined based on constitution file]
 
 ## Project Structure
 

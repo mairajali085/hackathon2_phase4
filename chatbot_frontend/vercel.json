@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "public": false,
+  "framework": "nextjs",
+  "env": {
+    "NEXT_PUBLIC_API_URL": "https://backend-2ziw6f6kl-mairajalis-projects.vercel.app"
+  },
+  "builds": [
+    {
+      "src": "package.json",
+      "use": "@vercel/next"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "/"
+    }
+  ]
+}

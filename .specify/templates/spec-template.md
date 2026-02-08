@@ -84,16 +84,16 @@
 
 ### Functional Requirements
 
-- **FR-001**: System MUST adhere to technology stack: Frontend: Next.js 16+ (App Router), TypeScript, Tailwind CSS; Backend: Python FastAPI, SQLModel ORM; Database: Neon Serverless PostgreSQL
-- **FR-002**: System MUST implement proper authentication and authorization with JWT tokens required in Authorization header
-- **FR-003**: System MUST ensure user data isolation - each user accesses only their tasks via authentication
-- **FR-004**: System MUST implement all API endpoints as specified: GET/POST/PUT/DELETE/PATCH for tasks with proper security protocols
-- **FR-005**: System MUST be responsive and adapt to different devices using Tailwind CSS
+- **FR-001**: System MUST [specific capability, e.g., "allow users to create accounts"]
+- **FR-002**: System MUST [specific capability, e.g., "validate email addresses"]  
+- **FR-003**: Users MUST be able to [key interaction, e.g., "reset their password"]
+- **FR-004**: System MUST [data requirement, e.g., "persist user preferences"]
+- **FR-005**: System MUST [behavior, e.g., "log all security events"]
 
 *Example of marking unclear requirements:*
 
-- **FR-006**: System MUST implement [NEEDS CLARIFICATION: specific feature not specified in constitution]
-- **FR-007**: System MUST follow [NEEDS CLARIFICATION: specific requirement not specified in constitution]
+- **FR-006**: System MUST authenticate users via [NEEDS CLARIFICATION: auth method not specified - email/password, SSO, OAuth?]
+- **FR-007**: System MUST retain user data for [NEEDS CLARIFICATION: retention period not specified]
 
 ### Key Entities *(include if feature involves data)*
 

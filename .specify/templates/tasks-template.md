@@ -62,12 +62,12 @@ description: "Task list template for feature implementation"
 
 Examples of foundational tasks (adjust based on your project):
 
-- [ ] T004 Setup database schema with SQLModel and Neon Serverless PostgreSQL
-- [ ] T005 [P] Implement authentication/authorization framework with Better Auth and JWT
-- [ ] T006 [P] Setup FastAPI routing and security middleware structure
-- [ ] T007 Create base models/entities that all stories depend on (User, Task)
+- [ ] T004 Setup database schema and migrations framework
+- [ ] T005 [P] Implement authentication/authorization framework
+- [ ] T006 [P] Setup API routing and middleware structure
+- [ ] T007 Create base models/entities that all stories depend on
 - [ ] T008 Configure error handling and logging infrastructure
-- [ ] T009 Setup environment configuration management with DATABASE_URL and BETTER_AUTH_SECRET
+- [ ] T009 Setup environment configuration management
 
 **Checkpoint**: Foundation ready - user story implementation can now begin in parallel
 
